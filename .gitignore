@@ -1,0 +1,12 @@
+# Local env overrides (if you add them later)
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
